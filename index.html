@@ -116,23 +116,13 @@
       });
     }
 
-    function retourBibliotheque() {
-      const url = isbnDetecte
-      ? URL_BIBLIOTHEQUE + "?isbn=" + encodeURIComponent(isbnDetecte)
-      : URL_BIBLIOTHEQUE;
+   function retourBibliotheque() {
+  const url = isbnDetecte
+    ? URL_BIBLIOTHEQUE + "?isbn=" + encodeURIComponent(isbnDetecte)
+    : URL_BIBLIOTHEQUE;
 
-      if (scanner) {
-        scanner.stop()
-        .then(() => {
-          window.location.href = url;
-        })
-        .catch(() => {
-          window.location.href = url;
-        });
-      } else {
-      window.location.href = url;
-      }
-    }
+  window.location.href = url;
+}
   </script>
 </body>
 </html>
